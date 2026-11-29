@@ -70,13 +70,19 @@ export const projects = [
   {
     id: 'raudhahcare',
     num: '01',
-    title: 'RaudhahCare  Web-Based Orphanage Management and Donation System for Raudhatul Al-Faeez',
-    category: 'Full-stack · Fintech ledger',
+    title: 'RaudhahCare: Web-Based Orphanage Management and Donation System for Raudhatul Al-Faeez',
+    category: 'Full-stack',
     summary:
       'An end-to-end welfare and donation management platform for Raudhatul Al-Faeez orphanage — built so every ringgit donated is traceable.',
-    problem: 'Donations and welfare records were hard to track and audit, with no single trusted source of truth.',
-    role: 'Designed the transactional ledger, role-based access model and audit trail; built the platform end-to-end.',
-    outcomes: ['Zero-discrepancy donor ledger', 'Role-based security gates', 'Instant audit trails'],
+    problem:
+      'Donations and welfare records were hard to track and audit, with no single trusted source of truth.',
+    role:
+      'Designed the transactional ledger, role-based access model and audit trail; built the platform end-to-end.',
+    outcomes: [
+      'Zero-discrepancy donor ledger',
+      'Role-based security gates',
+      'Instant audit trails',
+    ],
     tech: ['ASP.NET', 'C#', 'MySQL', 'Bootstrap'],
     flow: [
       { label: 'Donor & admin UI', sub: 'Bootstrap' },
@@ -135,22 +141,22 @@ export const journey = [
     upcoming: true,
   },
   {
+    when: 'Ongoing',
+    title: 'Bachelor of Software Engineering (Hons)',
+    org: 'UniKL MIIT',
+    body: 'Studying software architecture, design patterns, quality engineering and full-stack development.',
+  },
+  {
     when: '2026',
     title: 'Malaysia Testing Cup',
     org: 'Competitor',
     body: 'Competed in national software testing — applying ISO/IEC 25010 quality models and automated Playwright E2E testing.',
   },
   {
-    when: 'Ongoing',
-    title: 'Residential Council (RCC)',
+    when: '2025',
+    title: 'RESIDENTIAL COLLEGE COMMITTEE (RCC)',
     org: 'UniKL MIIT',
     body: 'Serving the residential community — organising, coordinating and representing fellow students.',
-  },
-  {
-    when: 'Ongoing',
-    title: 'Bachelor of Software Engineering (Hons)',
-    org: 'UniKL MIIT · Scholar',
-    body: 'Studying software architecture, design patterns, quality engineering and full-stack development.',
   },
 ];
 
