@@ -4,8 +4,20 @@ import { ArrowUpRight, ArrowRight, Copy, Check, Mail, MapPin, GraduationCap, Men
 import Waves from './component/Waves';
 import ArchDiagram from './components/ArchDiagram';
 import {
-  profile, nav, heroChips, stats, strengths, stack, process, projects, journey, beyond, certificates,
+  profile, nav, heroChips, strengths, stack, process, projects, journey, beyond, certificates,
 } from './data/profile';
+
+// Brand icons (lucide-react no longer ships brand logos).
+const GithubIcon = ({ size = 16 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" />
+  </svg>
+);
+const LinkedinIcon = ({ size = 16 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
+  </svg>
+);
 
 const ease = [0.2, 0.7, 0.2, 1];
 const reveal = {
@@ -134,7 +146,7 @@ export default function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.05, ease }}
               >
-                I design software systems <em className="serif grad">before</em> they get built.
+                I build full-stack systems that <em className="serif grad">hold up</em> in the real world.
               </motion.h1>
 
               <motion.p
@@ -143,8 +155,8 @@ export default function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.15, ease }}
               >
-                I&apos;m Ibrahim — a {profile.degree} scholar at {profile.school}. I turn rough ideas into
-                clear system blueprints: architecture, data flows and quality plans that teams can build with confidence.
+                I&apos;m Ibrahim — a Software Engineering student at {profile.school}, focused on full-stack development,
+                system design and quality. I build backends that hold up under real-world edge cases, and I test them properly.
               </motion.p>
 
               <motion.div
@@ -165,6 +177,8 @@ export default function App() {
               <motion.ul className="hero__meta" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }}>
                 <li><MapPin size={14} /> {profile.location}</li>
                 <li><GraduationCap size={14} /> {profile.school}</li>
+                <li><a href={profile.github} target="_blank" rel="noopener noreferrer"><GithubIcon size={14} /> GitHub</a></li>
+                <li><a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><LinkedinIcon size={14} /> LinkedIn</a></li>
               </motion.ul>
             </div>
 
@@ -204,17 +218,6 @@ export default function App() {
               ))}
             </motion.div>
           </div>
-
-          <div className="container">
-            <motion.dl className="stats" {...reveal}>
-              {stats.map((s) => (
-                <div key={s.label} className="stat">
-                  <dt className="stat__value">{s.value}</dt>
-                  <dd className="stat__label">{s.label}</dd>
-                </div>
-              ))}
-            </motion.dl>
-          </div>
         </section>
 
         {/* ---------- About / strengths ---------- */}
@@ -222,9 +225,9 @@ export default function App() {
           <div className="container">
             <SectionHead
               eyebrow="About"
-              title="An engineer who thinks in"
-              accent="systems."
-              intro="My strength isn’t typing the most code — it’s seeing the whole system. I plan the architecture, ask the right questions early, and make sure the result is tested to a real quality standard."
+              title="A developer who builds"
+              accent="and tests."
+              intro="I build backends that hold up under real-world edge cases — concurrent requests, retried payments, bad input — and I write the tests that prove it."
             />
             <div className="bento">
               {strengths.map((s, i) => (
@@ -265,7 +268,7 @@ export default function App() {
               eyebrow="Selected work"
               title="Case studies,"
               accent="from blueprint to build."
-              intro="Three systems where I shaped the architecture — the problem, my role, how it’s structured, and what it achieved."
+              intro="Three systems I built end-to-end — the problem, my role, how it’s structured, and what it achieved."
             />
             <div className="cases">
               {projects.map((p) => (
@@ -395,11 +398,11 @@ export default function App() {
             <motion.div className="contact" {...reveal}>
               <p className="eyebrow">Contact</p>
               <h2 className="h2 contact__title">
-                Have an idea that needs <em className="serif grad">a blueprint?</em>
+                Looking for a <em className="serif grad">full-stack intern?</em>
               </h2>
               <p className="lead">
-                I&apos;m looking for a 2027 internship in Software Engineering, Full-Stack.
-                The fastest way to reach me is email.
+                I&apos;m looking for a 2027 Full-Stack internship.
+                The fastest way to reach me is email, or connect with me on LinkedIn.
               </p>
               <div className="hero__cta">
                 <a className="btn btn--primary" href={`mailto:${profile.email}`}>
@@ -409,6 +412,12 @@ export default function App() {
                   {copied ? <Check size={16} /> : <Copy size={16} />}
                   {copied ? 'Copied' : 'Copy'}
                 </button>
+                <a className="btn btn--ghost" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+                  <LinkedinIcon size={16} /> LinkedIn
+                </a>
+                <a className="btn btn--ghost" href={profile.github} target="_blank" rel="noopener noreferrer">
+                  <GithubIcon size={16} /> GitHub
+                </a>
               </div>
             </motion.div>
           </div>
@@ -418,6 +427,11 @@ export default function App() {
       <footer className="footer">
         <div className="container footer__inner mono">
           <span>© 2026 {profile.name}</span>
+          <span>
+            <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+            {' · '}
+            <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </span>
           <span>{profile.location} · {time}</span>
           <a href="#top">Back to top <ArrowUpRight size={14} /></a>
         </div>

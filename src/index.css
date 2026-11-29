@@ -167,6 +167,8 @@ button { font: inherit; color: inherit; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero__meta { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; color: var(--faint); }
 .hero__meta li { display: inline-flex; align-items: center; gap: 7px; }
+.hero__meta a { display: inline-flex; align-items: center; gap: 7px; transition: color .2s; }
+.hero__meta a:hover { color: var(--text); }
 
 /* Portrait card */
 .portrait { position: relative; max-width: 420px; justify-self: end; width: 100%; }

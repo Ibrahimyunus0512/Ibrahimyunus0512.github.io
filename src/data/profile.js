@@ -4,8 +4,10 @@
 export const profile = {
   name: 'Muhammad Ibrahim Bin Yunus',
   shortName: 'ibrahim',
-  role: 'Software Engineer · System Architect',
-  email: 'ibrahimyunus0512@gmai.com',
+  role: 'Software Engineering Student · Full-Stack',
+  email: 'ibrahimyunus0512@gmail.com',
+  github: 'https://github.com/Ibrahimyunus0512',
+  linkedin: 'https://www.linkedin.com/in/ibrahim-yunus-4670a0394/',
   location: 'Kuala Lumpur, Malaysia',
   hometown: 'Selayang',
   timeZone: 'Asia/Kuala_Lumpur',
@@ -25,18 +27,12 @@ export const nav = [
   { href: '#contact', label: 'Contact' },
 ];
 
-export const heroChips = ['System Design', 'Sensor Fusion', 'QA · ISO/IEC 25010'];
-
-export const stats = [
-  { value: '03', label: 'Systems architected end-to-end' },
-  { value: '2026', label: 'Malaysia Testing Cup competitor' },
-  { value: '07', label: 'Core tools & standards' },
-];
+export const heroChips = ['Full-Stack', 'REST APIs', 'Playwright E2E'];
 
 export const strengths = [
   {
-    title: 'System architecture',
-    body: 'Breaking a fuzzy idea into services, data flows and boundaries that a team can actually build — before anyone writes code.',
+    title: 'Full-stack delivery',
+    body: 'Building features end-to-end — database schema, backend API and frontend — and shipping them as working, deployable software.',
   },
   {
     title: 'Ideation & requirements',
@@ -164,17 +160,10 @@ export const projects = [
 
 export const journey = [
   {
-    when: '2031',
-    title: 'AI Engineer',
-    org: '5-Year Career Goal',
-    body: 'Transitioning from five years of core software engineering into AI Engineering — architecting production-grade LLM applications, intelligent automation, and scalable AI systems.',
-    upcoming: true,
-  },
-  {
     when: '2027',
     title: 'Software Engineering Internship',
     org: 'Open to offers',
-    body: 'Looking for Software Engineering, Full-Stack or Application Security teams where engineering rigor meets great product design.',
+    body: 'Looking for a Full-Stack internship where I can build, test and ship real features across the backend and frontend.',
     upcoming: true,
   },
   {
@@ -182,6 +171,12 @@ export const journey = [
     title: 'Bachelor of Software Engineering (Hons)',
     org: 'UniKL MIIT',
     body: 'Studying software architecture, design patterns, quality engineering and full-stack development.',
+  },
+  {
+    when: '2026',
+    title: 'Malaysia Testing Cup',
+    org: 'National software testing competition',
+    body: 'Competed in a national software testing competition, applying ISO/IEC 25010 quality models and automated Playwright end-to-end tests.',
   },
   {
     when: '2025',
