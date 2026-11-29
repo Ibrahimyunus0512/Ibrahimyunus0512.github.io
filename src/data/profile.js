@@ -12,7 +12,7 @@ export const profile = {
   photo: '/profile.jpeg',
   status: 'Available for 2027 internship',
   school: 'UniKL MIIT',
-  degree: 'Bachelor of Software Engineering (Hons)',
+  degree: 'Bachelor of Software Engineering with Honour',
   motto: 'Build reliably, learn relentlessly, ship thoughtfully.',
 };
 
@@ -53,17 +53,33 @@ export const strengths = [
 ];
 
 export const stack = [
-  { group: 'Backend', items: ['ASP.NET / C#', 'Python / Django', 'Java'] },
-  { group: 'Frontend', items: ['React 19'] },
-  { group: 'Data', items: ['MySQL'] },
-  { group: 'Quality', items: ['Playwright', 'ISO/IEC 25010'] },
+  { group: 'Backend', items: ['C# / ASP.NET', 'Python (Django, FastAPI)', 'Java'] },
+  { group: 'Frontend', items: ['React', 'TypeScript', 'Bootstrap 5', 'HTML / CSS'] },
+  { group: 'Data', items: ['MySQL', 'PostgreSQL', 'Firebase'] },
+  { group: 'Quality & Tools', items: ['Playwright', 'Docker', 'Git', 'ISO/IEC 25010'] },
 ];
 
 export const process = [
-  { step: '01', title: 'Understand', body: 'Talk to the people involved, map the real problem, write down constraints and success criteria.' },
-  { step: '02', title: 'Architect', body: 'Sketch components, data models and flows. Pick patterns and trade-offs deliberately, and document them.' },
-  { step: '03', title: 'Build together', body: 'Turn the blueprint into tasks, prototype the risky parts first, and keep the team aligned on the plan.' },
-  { step: '04', title: 'Verify', body: 'Measure against quality standards and automate the tests, so the system is trusted — not just finished.' },
+  {
+    step: '01',
+    title: 'Scope & Constraints',
+    body: 'Talk to the actual users first, pin down exact requirements, and map out edge cases before writing a single line of code.',
+  },
+  {
+    step: '02',
+    title: 'Schema & Architecture',
+    body: 'Design normalized database tables, state flows, and API contracts early. Pick patterns like MVC, MVT, or Observer only where they solve a real problem.',
+  },
+  {
+    step: '03',
+    title: 'Iterative Build',
+    body: 'Tackle high-risk logic first, including concurrency locking, RBAC gates, and payment idempotency, while keeping milestones structured.',
+  },
+  {
+    step: '04',
+    title: 'Test & Harden',
+    body: 'Write automated unit and integration tests, run cross-browser Playwright checks, and verify the system against ISO/IEC 25010 quality metrics.',
+  },
 ];
 
 export const projects = [
@@ -186,16 +202,6 @@ export const beyond = {
   body: '',
 };
 
-// ---------------------------------------------------------------------------
-// CERTIFICATES
-// To add one: put the image in  public/certificates/  (e.g. aws.jpg),
-// then fill in a slot below. Leave `image` empty ('') to show a placeholder.
-//   title  – certificate name            e.g. 'AWS Cloud Practitioner'
-//   issuer – who issued it               e.g. 'Amazon Web Services'
-//   date   – when you got it             e.g. 'Mar 2027'
-//   image  – path from /public           e.g. '/certificates/aws.jpg'
-//   link   – optional verify URL         e.g. 'https://www.credly.com/...'
-// ---------------------------------------------------------------------------
 export const certificates = [
   { title: 'Malaysia Testing Cup 2026', issuer: 'Malaysia Software Testing Board', date: '14 November 2026', image: '/certificates/TestingCup.jpg', link: 'https://mstb.org/testing-cup/' },
   { title: '', issuer: '', date: '', image: '', link: '' },
