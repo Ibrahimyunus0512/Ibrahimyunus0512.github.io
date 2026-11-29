@@ -198,7 +198,7 @@ export const beyond = {
 };
 
 export const certificates = [
-  { title: 'Malaysia Testing Cup 2026', issuer: 'Malaysia Software Testing Board', date: '14 November 2026', image: 'public/certificates/MSTBLogo-512x512-wbg.webp', link: 'https://mstb.org/testing-cup/' },
+  { title: 'Malaysia Testing Cup 2026', issuer: 'Malaysia Software Testing Board', date: '14 November 2026', image: 'public/certificates/MSTBLogo-512x512-wbg.jpg', link: 'https://mstb.org/testing-cup/' },
   { title: '', issuer: '', date: '', image: '', link: '' },
   { title: '', issuer: '', date: '', image: '', link: '' },
 ];
