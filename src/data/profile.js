@@ -15,7 +15,7 @@ export const profile = {
   status: 'Available for 2027 internship',
   school: 'UniKL MIIT',
   degree: 'Bachelor of Software Engineering with Honour',
-  motto: 'Build reliably, learn relentlessly, ship thoughtfully.',
+  motto: 'First, solve the problem. Then, write the code.',
 };
 
 export const nav = [
