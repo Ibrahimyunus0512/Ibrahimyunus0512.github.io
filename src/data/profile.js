@@ -198,4 +198,6 @@ export const certificates = [
   { title: 'Malaysia Testing Cup 2026', issuer: 'Malaysia Software Testing Board', date: '14 November 2026', image: '/certificates/MSTBLogo-512x512-wbg.jpg', link: 'https://mstb.org/testing-cup/' },
   { title: 'Understanding Digital Transformation', issuer: 'MyDIGITAL Corporation (Coursera)', date: 'November 29, 2026', image: '/certificates/images.png', link: 'https://www.coursera.org/account/accomplishments/verify/JEPH6I0CIGOU'},
   { title: '', issuer: '', date: '', image: '', link: '' },
+  { title: '', issuer: '', date: '', image: '', link: '' },
+  { title: '', issuer: '', date: '', image: '', link: '' },
 ];
