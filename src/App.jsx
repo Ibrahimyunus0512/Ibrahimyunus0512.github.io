@@ -94,7 +94,7 @@ export default function App() {
       <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
         <div className="container nav__inner">
           <a href="#top" className="logo" aria-label="Home">
-            {profile.shortName}<span>*</span>
+            shortName: 'ibrahim',
           </a>
           <nav className={`nav__links ${menuOpen ? 'is-open' : ''}`} aria-label="Primary">
             {nav.map((n) => (
@@ -156,7 +156,7 @@ export default function App() {
                 transition={{ duration: 0.6, delay: 0.15, ease }}
               >
                 I&apos;m Ibrahim — a Software Engineering student at {profile.school}, focused on full-stack development,
-                system design and quality. I build backends that hold up under real-world edge cases, and I test them properly.
+                system design and quality. I build backends that hold up under real-world edge cases, and I test them based on ISO/IEC 25010 method.
               </motion.p>
 
               <motion.div
