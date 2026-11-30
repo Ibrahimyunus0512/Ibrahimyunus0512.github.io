@@ -94,7 +94,7 @@ export default function App() {
       <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
         <div className="container nav__inner">
           <a href="#top" className="logo" aria-label="Home">
-            shortName: 'ibrahim',
+            {profile.shortName}
           </a>
           <nav className={`nav__links ${menuOpen ? 'is-open' : ''}`} aria-label="Primary">
             {nav.map((n) => (
