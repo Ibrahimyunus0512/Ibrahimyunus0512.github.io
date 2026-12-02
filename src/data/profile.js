@@ -198,5 +198,6 @@ export const beyond = {
 export const certificates = [
   { title: 'Malaysia Testing Cup 2026', issuer: 'Malaysia Software Testing Board', date: '14 November 2026', image: '/certificates/MSTBLogo-512x512-wbg.jpg', link: 'https://mstb.org/testing-cup/' },
   { title: 'Understanding Digital Transformation', issuer: 'MyDIGITAL Corporation', date: 'November 29, 2026', image: '/certificates/images.png', link: 'https://www.coursera.org/account/accomplishments/verify/JEPH6I0CIGOU'},
-  { title: 'Data Analytics Foundations: Turn Data into Insights', issuer: 'IBM', date: 'November 30, 2026', image: '/certificates/IBM_logo.png', link: 'https://www.coursera.org/account/accomplishments/certificate/RVSAQZU0M93H'}
+  { title: 'Data Analytics Foundations: Turn Data into Insights', issuer: 'IBM', date: 'November 30, 2026', image: '/certificates/IBM_logo.png', link: 'https://www.coursera.org/account/accomplishments/certificate/RVSAQZU0M93H'},
+  { title: 'Introduction to DevOps', issuer: 'IBM', date: 'December 1, 2026', image: '/certificates/IBM_logo.png', link: 'https://www.coursera.org/account/accomplishments/verify/CY8HHSABO4I7'}
 ];
